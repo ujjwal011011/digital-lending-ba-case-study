@@ -1,0 +1,35 @@
+objective,business_requirement,functional_requirements,user_story,origin,capability,test,acceptance_owner
+BO-1,BR-01,FR-01.1 FR-01.2 FR-01.3 FR-01.4,US-01,Source backlog,Retry and escalate,UAT-01,Credit Operations
+BO-1,BR-01,FR-01.6,US-02,Source backlog,Age unresolved scores,UAT-02,Credit Risk
+BO-1,BR-01,FR-01.5,US-03,Source backlog,Reuse bureau enquiry,UAT-03,Credit Risk
+BO-1 BO-4,BR-02,FR-02.1 FR-02.3,US-04,Source backlog,Append KYC history,UAT-04,Compliance
+BO-1 BO-4,BR-02,FR-02.2,US-05,Source backlog,Quarantine unlinked callbacks,UAT-05,Engineering
+BO-1 BO-4,BR-02,FR-02.4,US-06,Source backlog,Measure the review queue,UAT-06,Operations
+BO-1 BO-4,BR-02,FR-02.5,US-07,Source backlog,Control KYC reasons,UAT-07,Compliance
+BO-1 BO-4,BR-02,FR-02.6,US-08,Source backlog,Apply KYC retry limits,UAT-08,Compliance
+BO-2,BR-09,FR-02.8,US-09,Source backlog,Gate a KYC release,UAT-09,Compliance
+BO-1 BO-4,BR-03,FR-03.1 FR-03.2,US-10,Source backlog,Track screen exits,UAT-10,Product
+BO-1 BO-4,BR-03,FR-03.3,US-11,Source backlog,Distinguish bank outcomes,UAT-11,Product
+BO-1 BO-4,BR-03,FR-03.4,US-12,Source backlog,Offer an optional exit prompt,UAT-12,Product
+BO-4,BR-04,FR-04.1 FR-04.2,US-13,Source backlog,Keep all failed rules,UAT-13,Credit Risk
+BO-2 BO-4,BR-04 BR-09,FR-04.3,US-14,Source backlog,Version the list rule,UAT-14,Compliance
+BO-2 BO-3,BR-05,FR-05.1 FR-05.2 FR-05.3,US-15,Source backlog,Label default measures,UAT-15,Credit Risk
+BO-1 BO-2,BR-06,FR-06.1 FR-06.2,US-16,Source backlog,Reconcile the funnel,UAT-16,Product
+BO-1 BO-2,BR-06,FR-05.2 FR-06.3,US-17,Source backlog,Apply cohort maturity,UAT-17,Credit Risk
+BO-1 BO-2,BR-06 BR-08,FR-06.4,US-18,Source backlog,Deliver threshold alerts,UAT-18,Business Head
+BO-2,BR-08,FR-08.1 FR-08.2,US-19,Source backlog,Block an incomplete pilot,UAT-19,Credit Risk
+BO-2,BR-08 BR-09,FR-08.4,US-20,Source backlog,Pause and restore prior rule,UAT-20,Business Head
+BO-2,BR-08,FR-08.3,US-21,Source backlog,Compare pilot and control,UAT-21,Product
+BO-4,BR-07,FR-07.1 FR-07.2,US-22,Source backlog,Link repeat applications,UAT-22,Product
+BO-4,BR-10,FR-10.1 FR-10.4,US-23,Source backlog,Link Collections cases,UAT-23,Collections
+BO-4,BR-10,FR-10.2 FR-10.3,US-24,Source backlog,Capture repayment outcome,UAT-24,Collections
+BO-1 BO-4,BR-02,FR-02.7,US-25,Portfolio addition,Reconcile KYC status view,UAT-25,Operations
+BO-1 BO-2,BR-06,FR-06.5,US-26,Portfolio addition,Export with permissions,UAT-26,Product
+Cross-cutting,NFR-01,,,Source BRD,Audit trail,UAT-N01,Compliance
+Cross-cutting,NFR-02,,,Source BRD,Privacy and access,UAT-N02,Compliance
+Cross-cutting,NFR-03,,,Source BRD,Fail-safe logging,UAT-N03,Engineering
+Cross-cutting,NFR-04,,,Source BRD,Data reconciliation,UAT-N04,Engineering
+Cross-cutting,NFR-05,,,Source BRD,Configurable thresholds,UAT-N05,Engineering
+Cross-cutting,NFR-06,,,Source BRD,Report refresh,UAT-N06,Product
+Cross-cutting,NFR-07,,,Source BRD,Capacity,UAT-N07,Engineering
+Cross-cutting,NFR-08,,,Source BRD,Cost ceiling,UAT-N08,Finance

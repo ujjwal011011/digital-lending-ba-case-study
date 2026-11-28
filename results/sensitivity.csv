@@ -1,0 +1,7 @@
+scenario,base_90plus_fraction,extra_loans,conversion_pct,blended_90plus_pct,ceiling_status
+Low,0.046,111,17.611,4.609,Above ceiling
+Low,0.04,111,17.611,4.013,Within ceiling
+Central,0.046,296,17.796,4.607,Above ceiling
+Central,0.04,296,17.796,4.017,Within ceiling
+High,0.046,566,18.066,4.581,Above ceiling
+High,0.04,566,18.066,4.0,Within ceiling

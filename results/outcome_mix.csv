@@ -1,0 +1,16 @@
+population,outcome,cases,share_pct,cumulative_pct
+KYC non-progression,Pending,11582,55.15,55.15
+KYC non-progression,Document check failed,5248,24.99,80.14
+KYC non-progression,Face match failed,4170,19.86,100.0
+No decision,Bank statement,3106,47.06,47.06
+No decision,Employment or income,2013,30.5,77.56
+No decision,Scored with no outcome,1481,22.44,100.0
+Policy rejection,Low bureau score,4708,37.97,37.97
+Policy rejection,Income too low for amount,2647,21.35,59.31
+Policy rejection,Too many enquiries or debt,2254,18.18,77.49
+Policy rejection,Employer outside approved list,1486,11.98,89.48
+Policy rejection,Bank statement red flags,905,7.3,96.77
+Policy rejection,Other,400,3.23,100.0
+Underwriting,Approved,22000,53.66,53.66
+Underwriting,Policy rejection,12400,30.24,83.9
+Underwriting,No decision at seven days,6600,16.1,100.0

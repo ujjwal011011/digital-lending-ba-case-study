@@ -1,0 +1,11 @@
+step,stage,entrants,advanced,lost,stage_loss_pct
+1,Personal details,100000,91000,9000,9.0
+2,Income and employment,91000,75000,16000,17.58
+3,Credit consent,75000,67000,8000,10.67
+4,Offer range,67000,62000,5000,7.46
+5,KYC,62000,41000,21000,33.87
+6,Underwriting,41000,22000,19000,46.34
+7,Offer screen,22000,20000,2000,9.09
+8,E-sign,20000,18700,1300,6.5
+9,Bank account,18700,17500,1200,6.42
+10,Disbursed,17500,,,

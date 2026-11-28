@@ -1,0 +1,16 @@
+population,outcome,cases
+KYC non-progression,Pending,11582
+KYC non-progression,Document check failed,5248
+KYC non-progression,Face match failed,4170
+Underwriting,Approved,22000
+Underwriting,Policy rejection,12400
+Underwriting,No decision at seven days,6600
+No decision,Bank statement,3106
+No decision,Employment or income,2013
+No decision,Scored with no outcome,1481
+Policy rejection,Low bureau score,4708
+Policy rejection,Income too low for amount,2647
+Policy rejection,Too many enquiries or debt,2254
+Policy rejection,Employer outside approved list,1486
+Policy rejection,Bank statement red flags,905
+Policy rejection,Other,400
